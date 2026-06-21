@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offer-map"
+version = "0.1.0"
+description = "Impartial product offer mapper with Google search discovery and price alerts"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "typer>=0.12.0",
+  "sqlalchemy>=2.0.0",
+  "pydantic>=2.0.0",
+  "pydantic-settings>=2.0.0",
+  "email-validator>=2.0.0",
+  "httpx>=0.27.0",
+  "apscheduler>=3.10.0",
+]
+
+[project.scripts]
+offer-map = "offer_map.cli:main"
+offer-map-serve = "offer_map.serve:main"
+
+[tool.setuptools.packages.find]
+include = ["offer_map*"]

@@ -1,0 +1,14 @@
+# Free public URL on Render: https://offer-map.onrender.com (or your chosen name)
+# Dashboard: https://dashboard.render.com
+services:
+  - type: web
+    name: offer-map
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /api/health
+    envVars:
+      - key: OFFER_MAP_OPEN_ACCESS
+        value: "true"
+      - key: OFFER_MAP_DISCOVERY_MODE
+        value: demo

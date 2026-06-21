@@ -1,0 +1,21 @@
+app = "offer-map"
+primary_region = "gru"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  OFFER_MAP_OPEN_ACCESS = "true"
+  OFFER_MAP_DISCOVERY_MODE = "demo"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    path = "/api/health"
+    interval = "30s"
+    timeout = "5s"

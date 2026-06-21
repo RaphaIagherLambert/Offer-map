@@ -1,0 +1,15 @@
+.venv
+venv
+__pycache__
+*.py[cod]
+.env
+*.db
+.git
+.pytest_cache
+.mypy_cache
+preview-web/node_modules
+agent-run.log
+STANDALONE.md
+run-standalone.bat
+run-standalone.ps1
+setup.ps1
